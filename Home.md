@@ -13,7 +13,8 @@ The software can play video and active webcam in background. The user only have 
 We are preparing this project by drawing and visioning certain objectives as:
 * To analysis, design and develop real-time application.
 * To develop simple interactive media player.
-* To provide functions to open, close, start, resume media files using color recognition functions.  Provide solution for people who disable to move.
+* To provide functions to open, close, start, resume media files using color recognition functions.  
+* Provide solution for people who disable to move.
 
 **Scope :**  
 * Videos and audios are highly used digital media in the world so our Media player act as a proparatory software for usage of certain media files.
