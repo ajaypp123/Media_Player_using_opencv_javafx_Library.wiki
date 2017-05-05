@@ -1,6 +1,6 @@
 Welcome to the Media_Player_using_opencv_javafx_Library wiki!
 
-                                   ## **__Media Player using Image Processing__**
+                                    __Media Player using Image Processing__
 
 **Project Statement:**
 To design and develop media player in-bounded as a color recognizing special functions.  
@@ -20,3 +20,5 @@ We are preparing this project by drawing and visioning certain objectives as:
 * Videos and audios are highly used digital media in the world so our Media player act as a proparatory software for usage of certain media files.
 * This project helps peoples to use and handle media view streams as per need.
 * Due to it’s ease of handling it can be more productive as for usage.
+
+[Next Page...](https://github.com/ajaypp123/Media_Player_using_opencv_javafx_Library/wiki/Functional-Components)
