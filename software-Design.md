@@ -1,0 +1,1 @@
+![](https://github.com/ajaypp123/Media_Player_using_opencv_javafx_Library/blob/master/images/fxmldesign.png?raw=true)
